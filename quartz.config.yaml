@@ -1,0 +1,83 @@
+extends: default
+configuration:
+  pageTitle: ShopAgorArt
+  baseUrl: shopagorart.github.io
+  analytics: null
+  locale: en-US
+  enablePopovers: false
+  theme:
+    typography:
+      title: Playfair Display
+      header: Playfair Display
+      body: Nunito
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#14100e"
+        lightgray: "#3a2f2a"
+        gray: "#9a887b"
+        darkgray: "#e8ded4"
+        dark: "#fff5ea"
+        secondary: "#e3895c"
+        tertiary: "#d9b26f"
+        highlight: rgba(227, 137, 92, 0.12)
+        textHighlight: "#d9b26f55"
+      darkMode:
+        light: "#1d1917"
+        lightgray: "#3a322d"
+        gray: "#8c7b6f"
+        darkgray: "#e6ddd5"
+        dark: "#f5efe9"
+        secondary: "#e08b6c"
+        tertiary: "#7fbf9f"
+        highlight: rgba(224, 139, 108, 0.12)
+        textHighlight: "#b3aa0288"
+  links:
+    openLinksInNewTab: true
+    externalLinkIcon: false
+    lazyLoad: true
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/explorer"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/darkmode"
+    enabled: false
+  - source: "@quartz-community/table-of-contents"
+    enabled: false
+  - source: "@quartz-community/spacer"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/page-title"
+    enabled: true
+    layout:
+      position: header
+      priority: 10
+  - source: "@quartz-community/search"
+    enabled: true
+    layout:
+      position: header
+      priority: 20
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        Shop on Etsy: https://www.etsy.com/shop/shopagorart
+        All Products: https://shopagorart.github.io/all-products
+        All Gift Guides: https://shopagorart.github.io/
+    layout:
+      position: footer
+      priority: 50
+layout:
+  byPageType:
+    content:
+      template: full-width
+    folder:
+      template: full-width
+    tag:
+      template: full-width
