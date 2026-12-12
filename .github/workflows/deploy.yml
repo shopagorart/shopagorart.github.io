@@ -1,12 +1,14 @@
-name: Deploy Quartz site to GitHub Pages
+name: Sync Etsy and deploy site
 
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: "17 3 * * *"   # every day at 03:17 UTC
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -15,11 +17,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Add new Etsy listings to the site
+        env:
+          ETSY_API_KEY: ${{ secrets.ETSY_API_KEY }}
+          ETSY_SHOP_NAME: shopagorart
+        run: python3 scripts/sync_etsy.py
+      - name: Save changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "etsy-sync-bot"
+            git config user.email "etsy-sync-bot@users.noreply.github.com"
+            git add -A
+            git commit -m "Sync new Etsy listings"
+            git push
+          else
+            echo "No changes"
+          fi
+
   build:
+    needs: sync
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: main
           fetch-depth: 0
       - uses: quartz-community/action@v1
 

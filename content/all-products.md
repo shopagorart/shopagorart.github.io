@@ -10,6 +10,8 @@ Every design from our Etsy shop, organized by theme. Tap any item to choose your
 
 <div class="chips"><a href="#christmas">Christmas (12)</a><a href="#cat-lovers">Cat Lovers (5)</a><a href="#mahjong">Mahjong (1)</a><a href="#science-and-math-teachers">Science and Math Teachers (11)</a><a href="#english-teachers-and-school-staff">English Teachers and School Staff (5)</a><a href="#gifts-for-dad">Gifts for Dad (5)</a><a href="#pasta-and-coffee-lovers">Pasta and Coffee Lovers (5)</a><a href="#halloween">Halloween (9)</a><a href="#thanksgiving-and-fall">Thanksgiving and Fall (3)</a><a href="#personalized-and-custom">Personalized and Custom (4)</a><a href="#nature-and-whimsical">Nature and Whimsical (7)</a></div>
 
+<!-- NEW-ARRIVALS-START --><!-- NEW-ARRIVALS-END -->
+
 ## Christmas
 
 *Read the guide: [[christmas-sweatshirts-and-shirts-2026|Christmas Sweatshirts and Shirts 2026: Funny, Cozy and Personalized]]*
