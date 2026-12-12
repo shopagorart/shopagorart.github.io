@@ -46,7 +46,15 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - uses: quartz-community/action@v1
+      - id: quartz
+        uses: quartz-community/action@v1
+        with:
+          upload-pages-artifact: "false"
+      - name: Add root files (search engine verification)
+        run: cp -R root-files/. "${{ steps.quartz.outputs.output }}/"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ steps.quartz.outputs.output }}
 
   deploy:
     needs: build
