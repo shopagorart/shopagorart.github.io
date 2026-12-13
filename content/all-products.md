@@ -1,5 +1,5 @@
 ---
-title: "Shop All 67 Designs: The Full ShopAgorArt Collection"
+title: "Shop All 71 Designs: The Full ShopAgorArt Collection"
 description: "Browse every ShopAgorArt design in one place: Christmas sweatshirts, cat lover shirts, mahjong tees, science teacher shirts, gifts for dad, Halloween, Thanksgiving and personalized apparel."
 tags:
   - shop
@@ -10,7 +10,14 @@ Every design from our Etsy shop, organized by theme. Tap any item to choose your
 
 <div class="chips"><a href="#christmas">Christmas (12)</a><a href="#cat-lovers">Cat Lovers (5)</a><a href="#mahjong">Mahjong (1)</a><a href="#science-and-math-teachers">Science and Math Teachers (11)</a><a href="#english-teachers-and-school-staff">English Teachers and School Staff (5)</a><a href="#gifts-for-dad">Gifts for Dad (5)</a><a href="#pasta-and-coffee-lovers">Pasta and Coffee Lovers (5)</a><a href="#halloween">Halloween (9)</a><a href="#thanksgiving-and-fall">Thanksgiving and Fall (3)</a><a href="#personalized-and-custom">Personalized and Custom (4)</a><a href="#nature-and-whimsical">Nature and Whimsical (7)</a></div>
 
-<!-- NEW-ARRIVALS-START --><!-- NEW-ARRIVALS-END -->
+<!-- NEW-ARRIVALS-START -->
+## New Arrivals
+
+*Our newest designs, added automatically as soon as they go live on Etsy.*
+
+<div class="guide-cards product-grid"><a class="guide-card" href="https://www.etsy.com/listing/4550971452" target="_blank" rel="noopener"><img src="" alt="Good Things Take Time Retro Floral Graphic Tee" loading="lazy"><span>Good Things Take Time Retro Floral Graphic Tee</span></a><a class="guide-card" href="https://www.etsy.com/listing/4550815574" target="_blank" rel="noopener"><img src="" alt="Retro Quote Graphic Tee" loading="lazy"><span>Retro Quote Graphic Tee</span></a><a class="guide-card" href="https://www.etsy.com/listing/4550788594" target="_blank" rel="noopener"><img src="" alt="You Can Do Hard Things Comfort Colors Shirt" loading="lazy"><span>You Can Do Hard Things Comfort Colors Shirt</span></a><a class="guide-card" href="https://www.etsy.com/listing/4504362700" target="_blank" rel="noopener"><img src="" alt="Dream Big Do Big Minimalist Typography T-Shirt" loading="lazy"><span>Dream Big Do Big Minimalist Typography T-Shirt</span></a></div>
+
+<!-- NEW-ARRIVALS-END -->
 
 ## Christmas
 
