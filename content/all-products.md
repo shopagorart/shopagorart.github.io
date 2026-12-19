@@ -1,5 +1,5 @@
 ---
-title: "Shop All 62 Designs: The Full ShopAgorArt Collection"
+title: "Shop All 61 Designs: The Full ShopAgorArt Collection"
 description: "Browse every ShopAgorArt design in one place: Christmas sweatshirts, cat lover shirts, mahjong tees, science teacher shirts, gifts for dad, Halloween, Thanksgiving and personalized apparel."
 tags:
   - shop
@@ -47,7 +47,7 @@ Every design from our Etsy shop, organized by theme. Tap any item to choose your
 
 *Read the guide: [[english-teacher-and-school-staff-shirts|English Teacher, Principal and School Staff Shirts]]*
 
-<div class="guide-cards product-grid"><a class="guide-card" href="https://www.etsy.com/listing/4561761440" target="_blank" rel="noopener"><img src="https://i.etsystatic.com/63450366/r/il/4a64de/8465126650/il_fullxfull.8465126650_r6nd.jpg" alt="Prepositions Grammar Shirt" loading="lazy"><span>Prepositions Grammar Shirt</span></a><a class="guide-card" href="https://www.etsy.com/listing/4561846153" target="_blank" rel="noopener"><img src="https://i.etsystatic.com/63450366/r/il/05761d/8513039127/il_fullxfull.8513039127_ovgd.jpg" alt="English Grammar Teacher Shirt" loading="lazy"><span>English Grammar Teacher Shirt</span></a><a class="guide-card" href="https://www.etsy.com/listing/4557331866" target="_blank" rel="noopener"><img src="https://i.etsystatic.com/63450366/r/il/ce5133/8717575864/il_fullxfull.8717575864_ttz0.jpg" alt="Fantasy Principal Shirt" loading="lazy"><span>Fantasy Principal Shirt</span></a></div>
+<div class="guide-cards product-grid"><a class="guide-card" href="https://www.etsy.com/listing/4561761440" target="_blank" rel="noopener"><img src="https://i.etsystatic.com/63450366/r/il/4a64de/8465126650/il_fullxfull.8465126650_r6nd.jpg" alt="Prepositions Grammar Shirt" loading="lazy"><span>Prepositions Grammar Shirt</span></a><a class="guide-card" href="https://www.etsy.com/listing/4561846153" target="_blank" rel="noopener"><img src="https://i.etsystatic.com/63450366/r/il/05761d/8513039127/il_fullxfull.8513039127_ovgd.jpg" alt="English Grammar Teacher Shirt" loading="lazy"><span>English Grammar Teacher Shirt</span></a></div>
 
 ## Gifts for Dad
 
